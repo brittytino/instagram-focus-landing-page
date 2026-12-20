@@ -89,7 +89,7 @@ export default function Footer() {
           <p className="text-xs text-muted/50">
             © {new Date().getFullYear()} iRetardgram · Built by{" "}
             <a
-              href="https://tinobritty.me"
+              href="https://tinobritty.in"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted hover:text-foreground transition-colors"
